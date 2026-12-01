@@ -1,112 +1,49 @@
-
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400;1,500;1,600&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400;1,500;1,600&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Caveat:wght@500;600&family=EB+Garamond:ital,wght@0,500;0,600;1,500&family=IBM+Plex+Mono:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,700;0,900;1,600&display=swap");
 @import "tailwindcss";
 
 @theme {
-    --font-display: "Playfair Display", Georgia, serif;
-      --font-stat: "EB Garamond", Georgia, serif;
-
-    --color-alpha:#ff6b00;
-    --color-bg:#111111
+  --color-paper: #FAF6EC;
+  --color-paper-2: #F2EBD8;
+  --color-sheet: #FDFBF2;
+  --color-ink: #17130C;
+  --color-ink-soft: #4A4234;
+  --color-night: #14100A;
+  --color-night-2: #1E1912;
+  --color-red: #C22A1B;
+  --color-red-deep: #9E1F14;
+  --color-frame: #D8CCA9;
+  --color-on-night: #F3EDDF;
+  --color-on-night-soft: #B9AE97;
+  --color-accent: #FF6B00;
+  --color-alpha: #FF6B00;
+  --font-stat: "EB Garamond", Georgia, serif;
+  --color-line: rgba(23, 19, 12, .17);
+  --color-line-soft: rgba(23, 19, 12, .09);
+  --font-sans: "Archivo", system-ui, sans-serif;
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-serif: "EB Garamond", Georgia, serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+  --font-hand: "Caveat", cursive;
+  --shadow-btn: 0 14px 34px rgba(0, 0, 0, .4);
+  --shadow-card: 0 14px 34px rgba(20, 16, 10, .10);
 }
 
-
-.lift {
-  transition: transform 0.5s ease, box-shadow 0.3s ease;
-}
-.lift:hover {
-  transform: translateY(-3px) scale(1.01);
-  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
-}
-.underline-hover {
-  position: relative;
-}
-.underline-hover::after {
-  content: "";
-  position: absolute;
-  left: 0;
-  bottom: -4px;
-  width: 100%;
-  height: 2px;
-  background: #FF6B00;
-  transform: scaleX(0);
-  transform-origin: left;
-  transition: transform 0.3s ease;
-}
-.underline-hover:hover::after {
-  transform: scaleX(1);
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-paper: #211B12;
+    --color-paper-2: #2A2317;
+    --color-ink: #F3EDDF;
+    --color-ink-soft: #C9BCA0;
+    --color-line: rgba(243, 237, 223, .24);
+    --color-line-soft: rgba(243, 237, 223, .12);
+    --color-frame: rgba(243, 237, 223, .34);
+    --shadow-card: 0 18px 40px rgba(0, 0, 0, .45);
+  }
 }
 
-.underline-active {
-  color: #FF6B00;
-}
-.underline-active::after {
-  transform: scaleX(1);
-}
 
 .lined-paper {
   background-color: #fffefa;
   background-image: repeating-linear-gradient(transparent, transparent 35px, #ece8e2 35px, #ece8e2 36px);
-}
-
-
-
-
-/* -------------------------------------------------- */
-
-
-footer{
-  padding: 2rem;
-  color: white;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  background-color: #111111 ;
-}
-
-.text{
-  font-family: "EB Garamond", Georgia, serif;
-}
-
-footer a{
-  display: flex;
-  align-items: center;
-  border-bottom: solid 1px white;
-}
-
-footer > :nth-child(2) {
-    font-size: 3rem;
-}
-
-
-footer > :nth-child(2) > span{
-  font-size: 1.5rem;
-}
-
-footer > a p{
-  font-size: 0.8rem;
-}
-
-
-
-@media (max-width:767px) {
-  footer{
-    display: flex;
-    flex-direction: column;
-    gap: 1.5rem;
-    
-  }
-
-
-  footer > :nth-child(2) {
-    font-size: 1.5rem;
-}
-
-
-footer > :nth-child(2) > span{
-  font-size: 0.8rem;
-}
-
 }
 

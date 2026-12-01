@@ -1,102 +1,141 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="./public/css/output.css">
-   
-    <title>Accueil</title>
-</head>
-<body>
-    <header class="bg-black z-50 opacity-[0.9]  py-[1rem] px-[4rem]  fixed w-full max-md:px-[0rem] max-md:gap-[2rem] max-md:flex max-md:flex-col max-md:pb-0   ">
-        <div class="flex items-center justify-between px-[1rem]">
-        <img src="./public/images/logo_sawti.webp" alt="" class="w-[7%] max-md:w-[23%]">
-        <nav class="text-white flex items-center gap-[3rem] text-[0.8rem] font-medium  max-md:hidden">
-            <a href="./index.html" class="hover:text-alpha underline-hover underline-active ">Acceuil</a>
-            <a href="./public/pages/signaler.html" class="hover:text-alpha underline-hover">Signaler</a>
-            <a href="./public/pages/aprés.html" class="hover:text-alpha underline-hover">Aprés</a>
-            <a href="./public/pages/aide.html" class="hover:text-alpha underline-hover">Aide</a>
-        </nav>
-        <!-- button -->
-        <div>
-            <button class="lift "><a href="" class="uppercase  transition-[0.5s] hover:bg-alpha bg-white py-[0.7rem] px-[1.1rem] text-[0.7rem] font-bold tracking-[0.1rem] flex gap-[0.8rem]"><p>Sortie Rapide</p><p>↗</p></a></button>
-        </div>
-
-        </div>
-        <nav class="text-white flex items-center gap-[3rem] text-[0.8rem] font-medium   hidden max-md:flex max-md:gap-[rem] max-md:block max-md:justify-center max-md:border-b max-md:border-t max-md:border-gray-700  max-md:py-[1rem] max-md:px-[-1rem] ">
-            <a href="./index.html" class="hover:text-alpha underline-hover underline-active ">Acceuil</a>
-            <a href="./public/pages/signaler.html" class="hover:text-alpha underline-hover">Signaler</a>
-            <a href="./public/pages/aprés.html" class="hover:text-alpha underline-hover">Aprés</a>
-            <a href="./public/pages/aide.html" class="hover:text-alpha underline-hover">Aide</a>
-        </nav>
-
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>Sawti — صوتي · Ma voix</title>
+    <link rel="stylesheet" href="./public/css/output.css" />
+  </head>
+  <body class="bg-paper font-sans text-base leading-[1.55] text-ink antialiased selection:bg-red selection:text-white">
+<header class="sticky top-0 z-[60] bg-[#0b0b0b] text-on-night">
+      <div class="grid grid-cols-[1fr_auto_1fr] items-center gap-x-[18px] max-w-[1400px] mx-auto px-5 min-h-16 max-[900px]:grid-cols-[1fr_auto] max-[900px]:gap-x-2.5">
+        <a class="flex gap-2.5 no-underline min-h-11 items-center justify-self-start" href="./index.html" aria-label="Sawti — retour à l'accueil">
+          <span class="font-display text-[26px] font-bold leading-none">صوتي</span>
+          <span class="w-px h-[22px] bg-on-night/40 self-center"></span>
+          <span class="font-mono tracking-[0.35em] text-[13px]">SAWTI</span>
+        </a>
+        <nav class="flex gap-1 justify-self-center self-stretch max-[900px]:col-span-full max-[900px]:w-full" aria-label="Navigation principale"><a href="./index.html" class="relative inline-flex items-center px-4 py-2.5 min-h-11 text-[15px] font-medium text-on-night hover:text-white after:absolute after:left-4 after:right-4 after:bottom-0 after:h-0.5 max-[900px]:flex-1 max-[900px]:justify-center max-[900px]:pt-1.5 max-[900px]:pb-3 text-accent after:bg-accent" aria-current="page">Accueil</a><a href="./public/pages/signaler.html" class="relative inline-flex items-center px-4 py-2.5 min-h-11 text-[15px] font-medium text-on-night hover:text-white after:absolute after:left-4 after:right-4 after:bottom-0 after:h-0.5 max-[900px]:flex-1 max-[900px]:justify-center max-[900px]:pt-1.5 max-[900px]:pb-3 after:bg-transparent">Signaler</a><a href="./public/pages/aprés.html" class="relative inline-flex items-center px-4 py-2.5 min-h-11 text-[15px] font-medium text-on-night hover:text-white after:absolute after:left-4 after:right-4 after:bottom-0 after:h-0.5 max-[900px]:flex-1 max-[900px]:justify-center max-[900px]:pt-1.5 max-[900px]:pb-3 after:bg-transparent">Après</a><a href="./public/pages/aide.html" class="relative inline-flex items-center px-4 py-2.5 min-h-11 text-[15px] font-medium text-on-night hover:text-white after:absolute after:left-4 after:right-4 after:bottom-0 after:h-0.5 max-[900px]:flex-1 max-[900px]:justify-center max-[900px]:pt-1.5 max-[900px]:pb-3 after:bg-transparent">Aide</a></nav>
+        <a class="bg-white text-[#111] no-underline justify-self-end font-mono text-xs font-semibold tracking-[0.18em] px-4 py-3 min-h-11 inline-flex items-center gap-2 border-2 border-white hover:bg-red hover:border-red hover:text-white" href="https://www.google.com" rel="noopener">SORTIE RAPIDE <span aria-hidden="true">↗</span></a>
+      </div>
     </header>
-
-
     <main>
-        <!-- hero section -->
-        <section class="bg-[url('/public/images/hero_section_bg.webp')]  w-full h-[100vh] bg-cover relative">
-            <div class="absolute bg-black w-full h-full opacity-[0.6]"></div>
-            <!-- contenue for hero section -->
-            <div class="absolute flex flex-col items-center justify-center h-full w-full gap-[2rem] pt-[5rem] max-md:px-[2rem]  ">
-                <h1 class="font-display uppercase text-white text-[8rem] w-[50%] text-center leading-[6.5rem] max-md:text-[5rem] max-md:w-[95%] max-md:leading-[4rem]">on a dit oui a sa place.</h1>
-                <div class="text-center flex flex-col gap-[0.7rem]">
-                <p class="text-white text-[1.2rem] max-md:text-[1rem]">Mariage forcé des mineures — 16 jours d'activisme, 25 novembre → 10 décembre.</p>
-                <p class="text-gray-400 text-[1rem] max-md:text-[0.8rem]  font-medium"><span class="text-white text-[0.9rem] font-semibold">12 millions</span> des filles mariees avant 18 ans chaque année<span class="text-alpha"> . </span>1 fille toutes les <span class="text-alpha"> 3 </span> secondes.</p>
-                </div>
-                <div class="flex  flex-col gap-[1rem] justfy-center text-center">
-                        <button class="lift "><a href="./public/pages/signaler.html" class="flex gap-[2rem]  items-center transition-[0.5s] hover:bg-[#ff7e1f] bg-alpha py-[1rem] px-[1.1rem] text-[0.9rem] font-bold "><p>Signaler maintenant</p><p class="text-[1.2rem]">→</p></a></button>
-                        <a href="#" class="  underline  underline-offset-8 text-white text-[0.8rem]  decoration-white hover:decoration-alpha hover:text-alpha transition-[1s]">ou réponds à 5 questions simples</a>
-                </div>
-                <div class="flex items-center gap-[0.5rem]">
-                    <span class="relative flex h-2.5 w-2.5">
-                        <span class="absolute inline-flex h-full w-full rounded-full bg-[#FF6B00] opacity-75 animate-ping"></span>
-                        <span class="relative inline-flex h-2.5 w-2.5 rounded-full bg-[#FF6B00]"></span>
-                    </span>
-                    <p class="text-gray-400 text-[0.7rem]">Depuis que tu es sur cette page, <span class="text-white font-semibold text-[0.9rem]">5</span> files on été mariée de force</p>
-                </div>
-                
-
+<section class="relative flex min-h-[calc(100svh-67px)] items-center justify-center text-center text-white overflow-hidden bg-[url('/public/images/hero_section_bg.webp')] bg-[center_22%] bg-cover bg-no-repeat">
+          <div class="absolute inset-0 bg-[linear-gradient(180deg,rgba(10,7,4,0.62)_0%,rgba(10,7,4,0.38)_42%,rgba(10,7,4,0.78)_100%)]" aria-hidden="true"></div>
+          <div class="absolute top-[9%] right-[5%] z-[3] font-mono font-semibold tracking-[0.14em] text-[#ff5a45] border-[3px] border-[#ff5a45] rounded-md px-4 py-2.5 text-[clamp(12px,2vw,17px)] uppercase rotate-[9deg] mix-blend-screen opacity-95 bg-[rgba(20,5,2,0.18)] text-center leading-[1.35] max-[900px]:top-3 max-[900px]:right-3" aria-hidden="true">Sans son<br />consentement</div>
+          <div class="relative z-[2] px-5 pt-[72px] pb-[84px] max-w-[900px]">
+            <p class="font-mono text-xs tracking-[0.28em] uppercase text-[#ffd9c2] mb-[26px]">Mariage forcé des mineures — 16 jours d'activisme · 25 novembre → 10 décembre</p>
+            <h1 class="font-display font-bold text-[clamp(46px,9.2vw,108px)] leading-[1.02] tracking-[0.01em] [text-shadow:0_4px_34px_rgba(0,0,0,0.55)]">ON A DIT<br /><span class="relative whitespace-nowrap after:absolute after:left-[-2%] after:right-[-2%] after:top-[56%] after:h-[0.075em] after:bg-red after:rotate-[-2.5deg] after:rounded-sm after:content-['']">OUI</span> À SA<br />PLACE.</h1>
+            <p class="mt-7 mx-auto text-[clamp(16px,2.4vw,20px)] text-[#f5ede2] max-w-[640px]"><strong class="text-white">12 millions</strong> de filles mariées avant 18 ans chaque année. <span class="text-accent font-bold">1 fille</span> toutes les <span class="text-accent font-bold">3 secondes</span>.</p>
+            <div class="mt-9 flex flex-col items-center gap-4">
+              <a class="bg-accent text-[#16100a] text-[17px] font-semibold px-[34px] py-[18px] min-h-14 inline-flex items-center gap-3.5 shadow-btn hover:bg-[#ff7d22] no-underline" href="./public/pages/signaler.html">Signaler maintenant <span aria-hidden="true">→</span></a>
+              <a class="text-white text-[15px] underline underline-offset-[5px] min-h-9 inline-flex items-center" href="./public/pages/signaler.html#bloc-questions">ou réponds à 5 questions simples</a>
             </div>
-
+            <div>
+              <span class="mt-[34px] mx-auto inline-flex items-center gap-2.5 text-[13.5px] text-[#e9dfce] bg-[rgba(10,7,4,0.45)] border border-white/20 px-[18px] py-2.5 rounded-full backdrop-blur-[3px]"><span class="w-[9px] h-[9px] rounded-full bg-accent shrink-0"></span><span>Depuis que tu es sur cette page, <b class="text-base text-white">1</b> <span id="tickLabel">fille a été mariée de force</span></span></span>
+            </div>
+          </div>
         </section>
 
-        <!-- secon section -->
-         <section class="bg-[#111111] px-[4rem] py-[2rem]   flex flex-col gap-[3rem] justify-center  max-md:px-[2rem]  ">
-            <div class="flex w-full justify-center items-center max-md:flex-col max-md:border-r max-md:border-gray-500 ">
-            <div class="flex flex-col gap-[3rem] w-[30%] max-md:w-full  py-[1rem] max-md:py-[3rem]  max-md:px-[1rem]  underline-hover lg:border-r border-gray-500 max-md:border-b max-md:border-gray-500 ">
-                <p class="text-alpha uppercase text-[0.7rem] font-semibold  ">source:unicef</p>
-                <div>
-                    <h2 class="font-stat text-white text-[4.5rem]">12 millions</h2>
-                    <p class="text-gray-400 font-lighter">par an</p>
-                </div>
+        <section class="bg-night text-on-night" aria-label="Les chiffres">
+          <div class="max-w-[1400px] mx-auto px-5">
+            <div class="grid grid-cols-3 max-[900px]:grid-cols-1">
+              <div class="px-[34px] pt-[44px] pb-10 border-l border-on-night/15 first:border-l-0 first:pl-0 max-[900px]:border-l-0 max-[900px]:border-t max-[900px]:border-on-night/15 max-[900px]:py-8 max-[900px]:px-0 max-[900px]:first:border-t-0">
+                <p class="font-mono text-[11px] tracking-[0.24em] text-accent mb-5">SOURCE : UNICEF</p>
+                <p class="font-serif text-[clamp(52px,7vw,84px)] leading-none font-semibold"><span>12</span> millions</p>
+                <p class="text-on-night-soft mt-2.5 text-[15px]">de filles mariées avant 18 ans, chaque année</p>
+              </div>
+              <div class="px-[34px] pt-[44px] pb-10 border-l border-on-night/15 first:border-l-0 first:pl-0 max-[900px]:border-l-0 max-[900px]:border-t max-[900px]:border-on-night/15 max-[900px]:py-8 max-[900px]:px-0 max-[900px]:first:border-t-0">
+                <p class="font-mono text-[11px] tracking-[0.24em] text-accent mb-5">SOURCE : UNICEF</p>
+                <p class="font-serif text-[clamp(52px,7vw,84px)] leading-none font-semibold"><span>1</span> fille</p>
+                <p class="text-on-night-soft mt-2.5 text-[15px]">toutes les 3 secondes, dans le monde</p>
+              </div>
+              <div class="px-[34px] pt-[44px] pb-10 border-l border-on-night/15 first:border-l-0 first:pl-0 max-[900px]:border-l-0 max-[900px]:border-t max-[900px]:border-on-night/15 max-[900px]:py-8 max-[900px]:px-0 max-[900px]:first:border-t-0">
+                <p class="font-mono text-[11px] tracking-[0.24em] text-accent mb-5">SOURCE : UNICEF</p>
+                <p class="font-serif text-[clamp(52px,7vw,84px)] leading-none font-semibold"><span>650</span> millions</p>
+                <p class="text-on-night-soft mt-2.5 text-[15px]">de femmes vivantes aujourd'hui, mariées enfants</p>
+              </div>
             </div>
-            <div class="flex flex-col gap-[3rem] w-[30%] max-md:w-full py-[1rem] max-md:py-[3rem] px-[3rem] max-md:px-[1rem] underline-hover lg:border-r border-gray-500  max-md:border-b max-md:border-gray-500">
-                <p class="text-alpha uppercase text-[0.7rem] font-semibold  ">source:unicef</p>
-                <div>
-                    <h2 class="font-stat text-white text-[4.5rem]">1 fille</h2>
-                    <p class="text-gray-400 font-lighter">toutes les 3 secondes</p>
-                </div>
-            </div>
-            <div class="flex flex-col gap-[3rem] w-[30%] max-md:w-full py-[1rem] max-md:py-[3rem] pl-[3rem] max-md:px-[1rem] underline-hover  ">
-                <p class="text-alpha uppercase text-[0.7rem] font-semibold  ">source:unicef</p>
-                <div>
-                    <h2 class="font-stat text-white text-[4.5rem]">650 millions</h2>
-                    <p class="text-gray-400 font-lighter">de femmes mariées avant 18 ans</p>
-                </div>
-            </div>
-            </div>
-            <div class="flex flex-col border border-gray-500 p-[3rem]">
-                <p class="text-[0.7rem] text-alpha tracking-[0.1rem] font-semibold">LA VOIX DU JOUR . ANONYME</p>
-                <div class="flex items-center justify-between max-md:flex-col max-md:justify-start max-md:items-start max-md:gap-[1rem]">
-                    <p class="text-[4rem] max-md:text-[2rem] text-white font-stat ">« Je n'osais pas en parler. »</p>
-                    <a href="" class="text-white hover:text-alpha transition-[1s] text-[0.7rem] max-md:text-start">Ajouter ma voix →</a>
-                </div>
-            </div>
-         </section>
+          </div>
+        </section>
 
+        <section class="py-[72px]">
+          <div class="max-w-[1400px] mx-auto px-5">
+            <div class="flex items-center gap-3.5 mb-3.5 flex-wrap">
+              <span class="font-mono text-xs font-semibold tracking-[0.22em] text-red border-[1.5px] border-red px-2.5 py-1.5 uppercase">Pièce nº 01 — Les faits</span>
+              <span class="flex-1 h-px bg-line min-w-10"></span>
+              <span class="h-[26px] w-[150px] opacity-75 bg-[repeating-linear-gradient(90deg,currentColor_0_2px,transparent_2px_5px,currentColor_5px_8px,transparent_8px_10px,currentColor_10px_11px,transparent_11px_16px,currentColor_16px_19px,transparent_19px_22px)]" aria-hidden="true"></span>
+            </div>
+            <div class="relative border border-frame p-[clamp(28px,5vw,54px)] before:absolute before:inset-[7px] before:border before:border-line-soft before:pointer-events-none before:content-['']">
+              <p class="font-mono text-[11.5px] tracking-[0.26em] text-red uppercase mb-5">La voix du jour · Anonyme</p>
+              <blockquote class="m-0 font-serif italic text-[clamp(32px,5.4vw,54px)] leading-[1.15] max-w-[700px]">« Je n'osais pas en parler. »</blockquote>
+              <a class="mt-[26px] inline-flex items-center gap-2.5 font-semibold underline underline-offset-[5px] text-ink text-base py-2 min-h-11" href="./public/pages/signaler.html">Ajouter ma voix <span aria-hidden="true">→</span></a>
+            </div>
+
+            <div class="h-16"></div>
+            <h2 class="font-display font-bold text-[clamp(34px,5.6vw,58px)] leading-[1.08] max-w-[720px]">Ce qu'un mariage forcé lui prend.</h2>
+            <p class="mt-3.5 text-ink-soft max-w-[520px] text-[16.5px]">Inventaire dressé à sa place, elle aussi. Chaque ligne est une chose qu'elle n'a pas choisi de perdre.</p>
+            <div class="mt-9 border-t-[1.5px] border-frame">
+              <div class="grid grid-cols-[64px_1fr_auto] gap-4 items-baseline px-1.5 py-5 border-b border-line max-[520px]:grid-cols-[44px_1fr]">
+                <span class="font-mono text-xs text-red tracking-[0.15em]">ART. 01</span>
+                <span class="font-display text-[clamp(22px,3.6vw,34px)] font-medium"><s class="decoration-red decoration-[3px]">Son école</s></span>
+                <span class="text-[13.5px] text-ink-soft text-right max-w-[260px] max-[520px]:col-start-2 max-[520px]:text-left">Elle quitte la classe avant d'avoir fini d'apprendre.</span>
+              </div>
+              <div class="grid grid-cols-[64px_1fr_auto] gap-4 items-baseline px-1.5 py-5 border-b border-line max-[520px]:grid-cols-[44px_1fr]">
+                <span class="font-mono text-xs text-red tracking-[0.15em]">ART. 02</span>
+                <span class="font-display text-[clamp(22px,3.6vw,34px)] font-medium"><s class="decoration-red decoration-[3px]">Son enfance</s></span>
+                <span class="text-[13.5px] text-ink-soft text-right max-w-[260px] max-[520px]:col-start-2 max-[520px]:text-left">Épouse et parfois mère, avant d'avoir été enfant jusqu'au bout.</span>
+              </div>
+              <div class="grid grid-cols-[64px_1fr_auto] gap-4 items-baseline px-1.5 py-5 border-b border-line max-[520px]:grid-cols-[44px_1fr]">
+                <span class="font-mono text-xs text-red tracking-[0.15em]">ART. 03</span>
+                <span class="font-display text-[clamp(22px,3.6vw,34px)] font-medium"><s class="decoration-red decoration-[3px]">Son corps</s></span>
+                <span class="text-[13.5px] text-ink-soft text-right max-w-[260px] max-[520px]:col-start-2 max-[520px]:text-left">Des grossesses précoces qui mettent sa santé en danger.</span>
+              </div>
+              <div class="grid grid-cols-[64px_1fr_auto] gap-4 items-baseline px-1.5 py-5 border-b border-line max-[520px]:grid-cols-[44px_1fr]">
+                <span class="font-mono text-xs text-red tracking-[0.15em]">ART. 04</span>
+                <span class="font-display text-[clamp(22px,3.6vw,34px)] font-medium"><s class="decoration-red decoration-[3px]">Son « non »</s></span>
+                <span class="text-[13.5px] text-ink-soft text-right max-w-[260px] max-[520px]:col-start-2 max-[520px]:text-left">Le mot le plus simple — et le premier qu'on lui retire.</span>
+              </div>
+              <div class="flex justify-between items-center gap-4 pt-[18px] flex-wrap">
+                <span class="font-mono text-[13px] tracking-[0.14em] text-red font-semibold uppercase">Verdict : rien de tout cela n'est un consentement</span>
+                <span class="font-mono text-xs tracking-[0.15em]">DOSSIER À ROUVRIR</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="bg-red text-[#fff6ec] relative overflow-hidden">
+          <div class="max-w-[1400px] mx-auto px-5">
+            <div class="grid grid-cols-[1.2fr_0.8fr] gap-[34px] items-center py-16 max-[900px]:grid-cols-1">
+              <div>
+                <p class="font-serif text-[clamp(64px,10vw,120px)] leading-[0.95] font-semibold">10 691</p>
+                <p class="text-[clamp(19px,2.6vw,26px)] leading-[1.4] font-display">mariages de mineures autorisés par des juges au Maroc, en une seule année.</p>
+                <p class="font-mono text-[11.5px] tracking-[0.24em] mt-4 text-[#ffd9c9] uppercase">Maroc · 2024 · Article 20 du Code de la famille</p>
+              </div>
+              <div class="justify-self-end font-mono font-semibold tracking-[0.14em] border-[3px] border-[#fff6ec] text-[#fff6ec] rounded-md px-[18px] py-3 rotate-[-7deg] uppercase text-[15px] text-center leading-[1.4] max-[900px]:justify-self-start" aria-hidden="true">Signé<br />sans elle</div>
+            </div>
+          </div>
+        </section>
+
+        <section class="bg-night py-[72px] text-center text-on-night">
+          <div class="max-w-[1400px] mx-auto px-5">
+            <h2 class="font-display text-[clamp(30px,5vw,50px)] font-bold">Ta voix peut ouvrir le dossier.</h2>
+            <p class="text-on-night-soft my-[14px] mx-auto mb-7 max-w-[480px]">Écrire, parler, ou répondre à cinq questions. Anonyme, gratuit, à ton rythme.</p>
+            <a class="bg-accent text-[#16100a] text-[17px] font-semibold px-[34px] py-[18px] min-h-14 inline-flex items-center gap-3.5 shadow-btn hover:bg-[#ff7d22] no-underline" href="./public/pages/signaler.html">Commencer un signalement <span aria-hidden="true">→</span></a>
+          </div>
+        </section>
     </main>
 
-
-</body>
+<footer class="bg-night text-on-night py-[54px] pb-10">
+      <div class="max-w-[1400px] mx-auto px-5">
+        <div class="flex justify-between items-center gap-[22px] flex-wrap">
+          <span class="text-[13px] text-on-night-soft">صوتي · sawti — Ma voix</span>
+          <span class="font-display text-[clamp(26px,4.4vw,42px)] font-bold text-center flex-1 min-w-[260px]">Le 11 décembre, on continue.</span>
+          <a class="text-on-night underline-offset-4 min-h-9 inline-flex items-center" href="https://www.google.com" rel="noopener">Sortie rapide ↗</a>
+        </div>
+        <p class="text-center text-on-night-soft text-[12.5px] mt-[30px] font-mono tracking-[0.08em]">PROJET ÉTUDIANT — 16 JOURS D'ACTIVISME CONTRE LES VIOLENCES BASÉES SUR LE GENRE · 25 NOV. → 10 DÉC. 2026</p>
+      </div>
+    </footer>
+  </body>
 </html>
