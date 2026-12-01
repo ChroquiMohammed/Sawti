@@ -21,9 +21,12 @@ A reporting platform against forced marriage of minors, built with HTML and CSS 
 
 ## Colors
 
+- Paper — #FAF6EC
+- Stamp red — #C22A1B
+- Frame — #D8CCA9
 - Orange (accent) — #FF6B00
-- Black (background) — #111111
-- Beige (light background) — #FDF8F0
+- Night (dark background) — #14100A
+- Ink — #17130C
 
 ## Fonts
 
@@ -31,6 +34,9 @@ A reporting platform against forced marriage of minors, built with HTML and CSS 
   https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400;1,500;1,600&display=swap
 - EB Garamond 600 — big numbers (font-stat)
   https://fonts.googleapis.com/css2?family=EB+Garamond:wght@500;600;700&display=swap
+- Archivo — body text
+- IBM Plex Mono — labels
+- Caveat — handwriting
 
 ## Tech
 
@@ -40,6 +46,7 @@ A reporting platform against forced marriage of minors, built with HTML and CSS 
 - Google Fonts
 - Git & GitHub
 - No JavaScript — everything interactive is pure HTML/CSS
+
 ## Project structure
 
 ```
@@ -50,10 +57,13 @@ sawti/
 │   │   ├── input.css
 │   │   └── output.css
 │   ├── images/
+│   │   ├── hero_section_bg.webp
 │   │   ├── logo_sawti.webp
-│   │   └── hero_section_bg.webp
+│   │   └── lettre.jpg
 │   └── pages/
-│       └── signaler.html
+│       ├── signaler.html
+│       ├── après.html
+│       └── aide.html
 ```
 
 ## How to work on it
@@ -67,3 +77,10 @@ npx @tailwindcss/cli -i ./public/css/input.css -o ./public/css/output.css --watc
 
 3. Open `index.html` in your browser.
 4. Do not edit `output.css` directly — it is generated from `input.css`.
+
+## What I learned
+
+- Using Tailwind CSS with the CLI and organising colors and fonts in a theme.
+- Setting a background image, and that the path inside CSS is relative to the CSS file, not the HTML file.
+- Making a site responsive (desktop first, mobile with `max-md:`).
+- Organising a project in several pages with a shared navigation.
