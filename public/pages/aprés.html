@@ -1,273 +1,144 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="../css/output.css">
-    <link rel="stylesheet" href="../css/input.css">
-    <title>Aprés</title>
-</head>
-<body class="bg-bg">
-    <header class="bg-black z-50 opacity-[0.8]  py-[1rem] px-[4rem]  fixed w-full max-md:px-[0rem] max-md:gap-[2rem] max-md:flex max-md:flex-col max-md:pb-0   ">
-        <div class="flex items-center justify-between px-[1rem]">
-        <img src="../images/logo_sawti.webp" alt="" class="w-[7%] max-md:w-[23%]">
-        <nav class="text-white flex items-center gap-[3rem] text-[0.8rem] font-medium  max-md:hidden">
-            <a href="../../index.html" class="hover:text-alpha underline-hover ">Acceuil</a>
-            <a href="./signaler.html" class="hover:text-alpha underline-hover">Signaler</a>
-            <a href="./aprés.html" class="hover:text-alpha underline-hover underline-active">Aprés</a>
-            <a href="./aide.html" class="hover:text-alpha underline-hover">Aide</a>
-        </nav>
-        <!-- button -->
-        <div>
-            <button class="lift "><a href="" class="uppercase  transition-[0.5s] hover:bg-alpha bg-white py-[0.7rem] px-[1.1rem] text-[0.7rem] font-bold tracking-[0.1rem] flex gap-[0.8rem]"><p>Sortie Rapide</p><p>↗</p></a></button>
-        </div>
-
-        </div>
-        <nav class="text-white flex items-center gap-[3rem] text-[0.8rem] font-medium   hidden max-md:flex max-md:gap-[rem] max-md:block max-md:justify-center max-md:border-b max-md:border-t max-md:border-gray-700  max-md:py-[1rem] max-md:px-[-1rem] ">
-            <a href="../../index.html" class="hover:text-alpha underline-hover ">Acceuil</a>
-            <a href="./signaler.html" class="hover:text-alpha underline-hover">Signaler</a>
-            <a href="./aprés.html" class="hover:text-alpha underline-hover underline-active">Aprés</a>
-            <a href="./aide.html" class="hover:text-alpha underline-hover">Aide</a>
-        </nav>
-
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>Sawti — صوتي · Aprés</title>
+    <link rel="stylesheet" href="../css/output.css" />
+  </head>
+  <body class="bg-paper font-sans text-base leading-[1.55] text-ink antialiased selection:bg-red selection:text-white">
+<header class="sticky top-0 z-[60] bg-[#0b0b0b] text-on-night">
+      <div class="grid grid-cols-[1fr_auto_1fr] items-center gap-x-[18px] max-w-[1400px] mx-auto px-5 min-h-16 max-[900px]:grid-cols-[1fr_auto] max-[900px]:gap-x-2.5">
+        <a class="flex gap-2.5 no-underline min-h-11 items-center justify-self-start" href="../../index.html" aria-label="Sawti — retour à l'accueil">
+          <span class="font-display text-[26px] font-bold leading-none">صوتي</span>
+          <span class="w-px h-[22px] bg-on-night/40 self-center"></span>
+          <span class="font-mono tracking-[0.35em] text-[13px]">SAWTI</span>
+        </a>
+        <nav class="flex gap-1 justify-self-center self-stretch max-[900px]:col-span-full max-[900px]:w-full" aria-label="Navigation principale"><a href="../../index.html" class="relative inline-flex items-center px-4 py-2.5 min-h-11 text-[15px] font-medium text-on-night hover:text-white after:absolute after:left-4 after:right-4 after:bottom-0 after:h-0.5 max-[900px]:flex-1 max-[900px]:justify-center max-[900px]:pt-1.5 max-[900px]:pb-3 after:bg-transparent">Accueil</a><a href="./signaler.html" class="relative inline-flex items-center px-4 py-2.5 min-h-11 text-[15px] font-medium text-on-night hover:text-white after:absolute after:left-4 after:right-4 after:bottom-0 after:h-0.5 max-[900px]:flex-1 max-[900px]:justify-center max-[900px]:pt-1.5 max-[900px]:pb-3 after:bg-transparent">Signaler</a><a href="./aprés.html" class="relative inline-flex items-center px-4 py-2.5 min-h-11 text-[15px] font-medium text-on-night hover:text-white after:absolute after:left-4 after:right-4 after:bottom-0 after:h-0.5 max-[900px]:flex-1 max-[900px]:justify-center max-[900px]:pt-1.5 max-[900px]:pb-3 text-accent after:bg-accent" aria-current="page">Après</a><a href="./aide.html" class="relative inline-flex items-center px-4 py-2.5 min-h-11 text-[15px] font-medium text-on-night hover:text-white after:absolute after:left-4 after:right-4 after:bottom-0 after:h-0.5 max-[900px]:flex-1 max-[900px]:justify-center max-[900px]:pt-1.5 max-[900px]:pb-3 after:bg-transparent">Aide</a></nav>
+        <a class="bg-white text-[#111] no-underline justify-self-end font-mono text-xs font-semibold tracking-[0.18em] px-4 py-3 min-h-11 inline-flex items-center gap-2 border-2 border-white hover:bg-red hover:border-red hover:text-white" href="https://www.google.com" rel="noopener">SORTIE RAPIDE <span aria-hidden="true">↗</span></a>
+      </div>
     </header>
-
-    <main class=" px-[4rem] py-[2rem] max-md:px-[1rem]">
-        <!-- hero section -->
-        <section class=" pt-[6rem] max-md:pt-[10rem] pb-[6rem]   border-b border-gray-600  flex flex-col  gap-[2rem]">
-            <div class="flex flex-col gap-[2rem] max-md:gap-[1rem]">
-                 <p class="uppercase text-white text-[0.8rem] font-semibold"><span class="text-alpha">02</span> aprés</p>
-                <p class="uppercase text-alpha text-[0.8rem]">et aprés ?</p>
-                <div class="flex items-end max-md:flex-col max-md:items-start justify-between max-md:gap-[2rem]">
-                    <h1 class="font-stat text-[6rem] max-md:text-[3rem] text-white w-[50%] max-md:w-full max-md:leading-[3rem] leading-[6rem]">Ta parole ouvre un chemin.</h1>
-                    <p class="text-gray-400 text-[0.9rem] w-[30%] max-md:w-full">Tu gardes le contrôle, à chaque etape. Rien ne se fait sans ton accord.</p>
-                </div>
-
+    <main>
+<section class="pt-14 pb-[72px]">
+          <div class="max-w-[1400px] mx-auto px-5">
+            <div class="flex items-center gap-3.5 mb-3.5 flex-wrap">
+              <span class="font-mono text-xs font-semibold tracking-[0.22em] text-red border-[1.5px] border-red px-2.5 py-1.5 uppercase">Pièce nº 03 — Après</span>
+              <span class="flex-1 h-px bg-line min-w-10"></span>
+              <span class="font-mono text-xs text-ink-soft tracking-[0.2em]">ET APRÈS ?</span>
             </div>
-            <!-- Container -->
-            <div class="relative">
-                 <div class="h-[2px] w-full bg-gray-600 absolute top-5 max-md:hidden">
-                </div>
-                <div class="flex justify-between max-md:flex-col items-center gap-[5rem] max-md:gap-[2rem] relative z-10">
-                <!-- Ecoute -->
-                <div class="w-1/4  flex flex-col gap-[1.5rem] max-md:w-full max-md:border-b max-md:border-gray-600 max-md:pb-[2rem]">
-
-                    <div class="bg-alpha flex items-center justify-center w-10 h-10 rounded-full">
-                        <span class="text-[0.6rem] font-semibold">01</span>
-                    </div>
-
-                    <div class="flex flex-col gap-[0.8rem]">
-                        <h3 class="text-[2rem] text-alpha font-stat">Écoute</h3>
-                        <p class=" font-semibold text-[0.9rem] text-gray-500">Une professionnelle formée t'écoute, sans jugement.</p>
-                    </div>
-                </div>    
-                
-                
-                <!-- Orientation -->
-                <div class="w-1/4 flex flex-col gap-[1.5rem] max-md:w-full max-md:border-b max-md:border-gray-600 max-md:pb-[2rem]">
-                    <div class="bg-bg border border-gray-600 flex items-center justify-center w-10 h-10 rounded-full ">
-                            <span class="text-[0.6rem] text-alpha font-semibold">02</span>
-                    </div>
-
-
-                    <div class="flex flex-col gap-[0.8rem]">
-                        <h3 class="text-[2rem] text-white font-stat">Orientation</h3>
-                        <p class="text-[0.9rem] font-semibold text-gray-500">Tu es dirigée vers l'aide adaptée : juridique, médicale ou psychologique.</p>
-                    </div>
-
-                </div>
-
-
-
-
-                <!-- Accompagnement -->
-
-                <div class="w-1/4 flex flex-col gap-[1.5rem] max-md:w-full max-md:border-b max-md:border-gray-600 max-md:pb-[2rem]">
-                    <div class="bg-bg border border-gray-600 flex items-center justify-center w-10 h-10 rounded-full ">
-                            <span class="text-[0.6rem] text-alpha font-semibold">03</span>
-                    </div>
-3                       <div class="flex flex-col gap-[0.8rem]">
-                        <h3 class="text-[2rem] text-white font-stat">Accompagnement</h3>
-                        <p class="text-[0.9rem] font-semibold text-gray-500">Tu n'es pas seule. Une personne avance avec toi.</p>
-                    </div>
-
-
-                </div>
-
-
-
-                <!-- Justice -->
-                <div class="w-1/4 flex flex-col gap-[1.5rem] max-md:w-full max-md:border-b max-md:border-gray-600 max-md:pb-[2rem]">
-
-                    <div class="bg-bg border border-gray-600 flex items-center justify-center w-10 h-10 rounded-full ">
-                        <span class="text-[0.6rem] text-alpha font-semibold">04</span>
-                    </div>
-
-
-                    <div class="flex flex-col gap-[0.8rem]">
-                        <h3 class="text-[2rem] text-white font-stat">Justice</h3>
-                        <p class="text-[0.9rem] font-semibold text-gray-500">Si TU le choisis : porter plainte et commencer une procédure.</p>
-                    </div>
-
-
-
-
-                </div>
-
-
-                </div>
-
+            <div class="flex justify-between items-end gap-[30px] flex-wrap">
+              <h2 class="font-display font-bold text-[clamp(34px,5.6vw,58px)] leading-[1.08] max-w-[720px]">Ta parole ouvre<br />un chemin.</h2>
+              <p class="text-ink-soft max-w-[520px] text-[16.5px]">Tu gardes le contrôle, à chaque étape. Rien ne se fait sans ton accord.</p>
             </div>
 
-
-            <!-- description -->
-
-            <div class="flex max-md:flex-col max-md:gap-[0.5rem]  border border-gray-600  px-[2rem] py-[2rem] gap-[4rem]">
-                <p class="text-[2rem] text-alpha font-semibold">01</p>
-                <div class="flex flex-col gap-[1.5rem]">
-                    <p class="text-[0.5rem] font-semibold text-alpha uppercase tracking-[0.1rem]">En détail</p>
-                    <div class="flex flex-col gap-[0.5rem]">
-                        <h3 class="text-[2rem] text-white font-stat">Écoute</h3>
-                        <p class=" font-semibold text-[0.9rem] text-gray-500 max-md:w-full w-[80%]">Tu racontes seulement ce que tu veux. La personne qui répond prend le temps, respecte tes silences et vérifie d’abord si tu es en sécurité.</p>
-
-                    </div>
-                    
-                </div>
+            <div class="relative mt-[52px] grid grid-cols-4 gap-[22px] max-[900px]:grid-cols-2 max-[900px]:gap-x-[18px] max-[900px]:gap-y-[30px]" role="group" aria-label="Les quatre étapes après un signalement">
+              <div class="absolute top-[23px] left-[4%] right-[4%] h-0.5 bg-line max-[900px]:hidden" aria-hidden="true"></div>
+              <div class="text-left text-ink p-0 relative">
+                <span class="w-[47px] h-[47px] rounded-full border-[1.5px] border-red bg-red text-white flex items-center justify-center font-mono text-[13px] font-semibold relative z-[1] mb-[18px]">01</span>
+                <h3 class="font-display text-2xl mb-2 text-red">Écoute</h3>
+                <p class="text-ink-soft text-[14.5px]">Une professionnelle formée t'écoute, sans jugement.</p>
+              </div>
+              <div class="text-left text-ink p-0 relative">
+                <span class="w-[47px] h-[47px] rounded-full border-[1.5px] border-frame bg-paper flex items-center justify-center font-mono text-[13px] font-semibold relative z-[1] mb-[18px]">02</span>
+                <h3 class="font-display text-2xl mb-2">Orientation</h3>
+                <p class="text-ink-soft text-[14.5px]">Tu es dirigée vers l'aide adaptée : juridique, médicale ou psychologique.</p>
+              </div>
+              <div class="text-left text-ink p-0 relative">
+                <span class="w-[47px] h-[47px] rounded-full border-[1.5px] border-frame bg-paper flex items-center justify-center font-mono text-[13px] font-semibold relative z-[1] mb-[18px]">03</span>
+                <h3 class="font-display text-2xl mb-2">Accompagnement</h3>
+                <p class="text-ink-soft text-[14.5px]">Tu n'es pas seule. Une personne avance avec toi.</p>
+              </div>
+              <div class="text-left text-ink p-0 relative">
+                <span class="w-[47px] h-[47px] rounded-full border-[1.5px] border-frame bg-paper flex items-center justify-center font-mono text-[13px] font-semibold relative z-[1] mb-[18px]">04</span>
+                <h3 class="font-display text-2xl mb-2">Justice</h3>
+                <p class="text-ink-soft text-[14.5px]">Si tu le choisis : porter plainte et commencer une procédure.</p>
+              </div>
             </div>
+
+            <div class="border border-frame mt-10 p-[clamp(26px,4vw,40px)] grid grid-cols-[110px_1fr] gap-[26px] max-[900px]:grid-cols-1 max-[900px]:gap-2">
+              <span class="font-serif text-[74px] leading-none text-red font-semibold" id="stepNum">01</span>
+              <div>
+                <p class="font-mono text-[11px] tracking-[0.26em] text-red uppercase mb-2.5">En détail</p>
+                <h3 class="font-display text-[30px] mb-2.5" id="stepTitle">Écoute</h3>
+                <p class="text-ink-soft max-w-[640px] text-[16.5px]" id="stepText">Tu racontes seulement ce que tu veux. La personne qui répond prend le temps, respecte tes silences et vérifie d'abord si tu es en sécurité.</p>
+              </div>
+            </div>
+
+            <div class="flex gap-x-11 gap-y-2 flex-wrap items-baseline border-y border-line py-[34px] mt-16 font-display text-[clamp(28px,4.6vw,46px)] font-bold">
+              <span>Anonyme.</span>
+              <span>Gratuit.</span>
+              <span class="text-red">Signaler ≠ porter plainte.</span>
+            </div>
+
+            <div class="h-16"></div>
+            <div class="grid grid-cols-[1.25fr_0.75fr] gap-14 items-start max-[900px]:grid-cols-1 max-[900px]:gap-10">
+              <div>
+                <div class="flex items-center gap-3.5 mb-3.5 flex-wrap">
+                  <span class="font-mono text-xs font-semibold tracking-[0.22em] text-red border-[1.5px] border-red px-2.5 py-1.5 uppercase">Questions que les filles se posent</span>
+                  <span class="flex-1 h-px bg-line min-w-10"></span>
+                </div>
+                <h2 class="font-display font-bold text-[clamp(30px,4.6vw,44px)] leading-[1.08] max-w-[720px] mb-[18px]">Tu peux demander.</h2>
+                <details class="border-b border-line group">
+                  <summary class="list-none cursor-pointer flex justify-between items-center gap-4 px-0.5 py-5 font-serif text-[22px] font-semibold min-h-14">Est-ce que mes parents vont le savoir ? <span class="font-mono text-red text-xl group-open:rotate-45" aria-hidden="true">+</span></summary>
+                  <p class="px-0.5 pb-[22px] text-ink-soft max-w-[560px]">Non. Le signalement est anonyme : personne ne saura que c'est toi, et rien n'est fait sans ton accord.</p>
+                </details>
+                <details class="border-b border-line group">
+                  <summary class="list-none cursor-pointer flex justify-between items-center gap-4 px-0.5 py-5 font-serif text-[22px] font-semibold min-h-14">Est-ce que je dois porter plainte ? <span class="font-mono text-red text-xl group-open:rotate-45" aria-hidden="true">+</span></summary>
+                  <p class="px-0.5 pb-[22px] text-ink-soft max-w-[560px]">Non. Signaler, c'est demander de l'aide et être écoutée. Porter plainte est un choix différent, que tu peux faire plus tard — ou jamais.</p>
+                </details>
+                <details class="border-b border-line group">
+                  <summary class="list-none cursor-pointer flex justify-between items-center gap-4 px-0.5 py-5 font-serif text-[22px] font-semibold min-h-14">C'est gratuit ? <span class="font-mono text-red text-xl group-open:rotate-45" aria-hidden="true">+</span></summary>
+                  <p class="px-0.5 pb-[22px] text-ink-soft max-w-[560px]">Oui. L'écoute, les conseils et l'accompagnement sont entièrement gratuits, comme les appels au 2511 et au 8350.</p>
+                </details>
+              </div>
+              <div class="border border-frame p-7">
+                <p class="font-mono text-[11px] tracking-[0.24em] text-red mb-3">PRÉPARE TON SIGNALEMENT</p>
+                <h3 class="font-display text-[27px] mb-2">Quelques repères.</h3>
+                <p class="text-ink-soft text-[14.5px] mb-[18px]">Tu n'as pas besoin de tout savoir. Voici ce qui peut aider, si tu l'as :</p>
+                <ul class="list-none m-0 p-0">
+                  <li class="flex gap-3 items-start border border-line px-[15px] py-[13px] mb-2.5 text-[15px]"><span class="text-red font-bold font-mono">✓</span> Ton prénom — ou pas, tu peux rester anonyme</li>
+                  <li class="flex gap-3 items-start border border-line px-[15px] py-[13px] mb-2.5 text-[15px]"><span class="text-red font-bold font-mono">✓</span> Ton âge</li>
+                  <li class="flex gap-3 items-start border border-line px-[15px] py-[13px] mb-2.5 text-[15px]"><span class="text-red font-bold font-mono">✓</span> Ce qui s'est passé, avec tes propres mots</li>
+                  <li class="flex gap-3 items-start border border-line px-[15px] py-[13px] mb-2.5 text-[15px]"><span class="text-red font-bold font-mono">✓</span> Une personne de confiance, si tu en as une</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="h-[70px]"></div>
+            <div class="flex items-center gap-3.5 mb-3.5 flex-wrap">
+              <span class="font-mono text-xs font-semibold tracking-[0.22em] text-red border-[1.5px] border-red px-2.5 py-1.5 uppercase">Elles ont signalé</span>
+              <span class="flex-1 h-px bg-line min-w-10"></span>
+            </div>
+            <div class="grid grid-cols-[0.8fr_1fr_1fr] gap-[18px] mt-9 items-stretch max-[900px]:grid-cols-1">
+              <div>
+                <h3 class="font-display text-[clamp(30px,4vw,42px)] leading-[1.12]">Après<br />le silence</h3>
+              </div>
+              <div class="bg-night-2 text-on-night p-7 border-t-[3px] border-red flex flex-col gap-3.5">
+                <span class="font-mono text-[11px] tracking-[0.2em] text-on-night-soft uppercase">01 · Anonyme, 16 ans</span>
+                <blockquote class="m-0 font-serif text-2xl leading-[1.3]">« Une éducatrice m'a crue dès le premier appel. »</blockquote>
+                <p class="text-on-night-soft text-sm">Elle a été orientée vers une association locale. Une juriste lui a expliqué ses droits et le mariage n'a pas eu lieu.</p>
+              </div>
+              <div class="bg-night-2 text-on-night p-7 border-t-[3px] border-red flex flex-col gap-3.5">
+                <span class="font-mono text-[11px] tracking-[0.2em] text-on-night-soft uppercase">02 · Anonyme, 17 ans</span>
+                <blockquote class="m-0 font-serif text-2xl leading-[1.3]">« Je pensais devoir tout affronter seule. »</blockquote>
+                <p class="text-on-night-soft text-sm">Elle a choisi une personne de confiance. Ensemble, elles ont préparé les démarches et trouvé un lieu sûr.</p>
+              </div>
+            </div>
+          </div>
         </section>
-
-        
-        <!-- second section -->
-        <section>
-
-            
-            <div class="font-stat flex gap-[4rem] items-center max-md:items-start max-md:gap-[1rem] py-[2rem] border-b border-gray-600 max-md:flex-col">
-                <span class="text-[4rem] max-md:text-[2.5rem] text-white">Anonyme</span>
-                <span class="text-[4rem] max-md:text-[2.5rem] text-white">Gratuit.</span>
-                <span class="text-alpha text-[4rem] max-md:text-[2.5rem]">Signaler # porter plainte.</span>
-            </div>
-
-
-            <div class="py-[5rem] gap-[1rem] border-b border-gray-600">
-                <p class="text-[0.6rem] text-alpha uppercase font-semibold">au maroc en 2024</p>
-                <p class="text-[2rem] max-md:text-[1.7rem] font-stat text-gray-600 max-md:w-full w-[60%]">IO 691 mariages de mineures autorises par des juges. <span class="text-white ">Signaler, c'est empêcher le prochain.</span></p>
-            </div>
-
-
-
-            <!-- Details -->
-             <div class="flex max-md:flex-col max-md:gap-[1rem] lg:border-b lg:border-gray-600 ">
-
-                
-                <div class="w-[70%] max-md:w-full lg:border-r max-md:border border-gray-600 flex flex-col gap-[1rem] p-[2rem]">
-                <div class="border-b border-gray-600 pb-[1rem]">
-                    <p class="text-alpha uppercase text-[0.6rem] tracking-[0.1rem]">question que les filles se posent</p>
-                    <p class="text-[3rem] text-white font-stat">Tu peux demander.</p>
-                </div>
-                <details class="group border-b border-gray-600 flex flex-col gap-[0.5rem] pb-[1rem] ">
-                    <summary class="flex  justify-between items-center cursor-pointer list-none">
-                        <p class="text-white font-stat text-[1.2rem] ">Est-ce que mes parents vont savoir ?</p>
-                        <span>
-                        <span class="text-alpha group-open:hidden text-[1.2rem]">+</span>
-                        <span class="hidden text-alpha group-open:inline">−</span>
-                        </span>
-                    </summary>
-                        <p class="text-gray-400 text-[0.8rem]">Non, ton signalement est anonyme.</p>
-                </details>
-                <details class="group border-b border-gray-600 flex flex-col gap-[0.5rem] pb-[1rem] ">
-                    <summary class="flex  justify-between items-center cursor-pointer list-none">
-                        <p class="text-white font-stat text-[1.2rem] ">Est-ce que je dois porter plainte ?</p>
-                        <span>
-                        <span class="text-alpha group-open:hidden text-[1.2rem]">+</span>
-                        <span class="hidden text-alpha group-open:inline">−</span>
-                        </span>
-                    </summary>
-                        <p class="text-gray-400 text-[0.8rem]">Non. Signaler # porter plainte. Tu choisis.</p>
-                </details>
-                <details class="group border-b border-gray-600 flex flex-col gap-[0.5rem] pb-[1rem] ">
-                    <summary class="flex  justify-between items-center cursor-pointer list-none">
-                        <p class="text-white font-stat text-[1.2rem] ">C'est gratuit ?</p>
-                        <span>
-                        <span class="text-alpha group-open:hidden text-[1.2rem]">+</span>
-                        <span class="hidden text-alpha group-open:inline">−</span>
-                        </span>
-                    </summary>
-                        <p class="text-gray-400 text-[0.8rem]">Oui, toujours gratuit.</p>
-                </details>
-
-                </div>
-
-
-
-                <div class="w-[30%] max-md:w-full p-[2rem] max-md:border border-gray-600 flex flex-col gap-[0.5rem]">
-                    <p class="text-alpha text-[0.7rem] tracking-[0.1rem] font-semibold">PRÉPARE TON SIGNALEMENT</p>
-                    <p class="text-[3rem] font-stat text-white ">Quelques repères.</p>
-                    <p class="text-gray-400 text-[0.8rem]">Tu n'as pas besoin de tout savoir. Coche ce que tu veux preparer.</p>
-
-                    <div class="flex flex-col gap-[1rem]">
-                        <div class="flex gap-[1rem] border border-gray-600 w-full py-[0.5rem] px-[1rem]">
-                            <input id="ton-nom" type="checkbox" class="accent-alpha">
-                            <label for="ton-nom" class="text-[0.8rem] text-gray-300">Ton nom - ou pas</label>
-                        </div>
-                        <div class="flex gap-[1rem] border border-gray-600 w-full py-[0.5rem] px-[1rem]">
-                            <input id="ton-nom" type="checkbox" class="accent-alpha">
-                            <label for="ton-nom" class="text-[0.8rem] text-gray-300">Ton nom - ou pas</label>
-                        </div>
-                        <div class="flex gap-[1rem] border border-gray-600 w-full py-[0.5rem] px-[1rem]">
-                            <input id="ton-nom" type="checkbox" class="accent-alpha">
-                            <label for="ton-nom" class="text-[0.8rem] text-gray-300">Ton nom - ou pas</label>
-                        </div>
-                        <div class="flex gap-[1rem] border border-gray-600 w-full py-[0.5rem] px-[1rem]">
-                            <input id="ton-nom" type="checkbox" class="accent-alpha">
-                            <label for="ton-nom" class="text-[0.8rem] text-gray-300">Ton nom - ou pas</label>
-                        </div>
-
-
-                    </div>
-
-                </div>
-
-
-             </div>
-        </section>
-
-
-        <!-- section 3 -->
-         <section class="p-[2rem] max-md:gap-[2rem] max-md:flex-col  flex">
-
-            <!-- left -->
-            <div>
-                <p class="uppercase text-[0.6rem] text-alpha font-semibold">Elles ont signalé</p>
-                <p class="text-[3rem]  font-stat text-white ">Aprés le silence</p>
-            </div>
-
-
-            <!-- right -->
-            <div class="flex max-md:flex-col gap-[1rem] justify-end">
-               
-               <div class="bg-[#1a1917] flex flex-col gap-[2rem] max-md:w-full w-[40%] p-[1rem] border-t border-alpha">
-                    <p class="uppercase text-[0.5rem] w-fit text-gray-600">01 . Anonyme. 16 ans</p> 
-                    <div class="flex flex-col gap-[0.5rem]">
-                        <p class="text-[1.6rem]  text-white font-stat w-[90%]">« Une éducatrice m'a crue dès le premier appel. »</p>
-                        <p class=" text-[0.7rem]  text-gray-400 w-[90%]">Elle a été orientée vers une association locale. Une juriste lui a expliqué ses droits et le mariage n'a pas eu lieu.</p>
-                    </div> 
-               </div> 
-               <div class="bg-[#1a1917] flex flex-col gap-[2rem] max-md:w-full  w-[40%] p-[1rem] border-t border-alpha">
-                    <p class="uppercase text-[0.5rem] w-fit text-gray-600">02 . Anonyme. 17 ans</p> 
-                    <div class="flex flex-col gap-[0.5rem]">
-                        <p class="text-[1.6rem]  text-white font-stat w-[90%]">« Je pensais devoir tout affronter seule. »</p>
-                        <p class=" text-[0.7rem]  text-gray-400 w-[90%]">Elle a choisi une personne de confiance. Ensemble, elles ont préparé les démarches et trouvé un lieu sûr.</p>
-                    </div> 
-               </div> 
-
-
-            </div>
-         </section>
-
-
     </main>
 
-
- 
-</body>
+<footer class="bg-night text-on-night py-[54px] pb-10">
+      <div class="max-w-[1400px] mx-auto px-5">
+        <div class="flex justify-between items-center gap-[22px] flex-wrap">
+          <span class="text-[13px] text-on-night-soft">صوتي · sawti — Ma voix</span>
+          <span class="font-display text-[clamp(26px,4.4vw,42px)] font-bold text-center flex-1 min-w-[260px]">Le 11 décembre, on continue.</span>
+          <a class="text-on-night underline-offset-4 min-h-9 inline-flex items-center" href="https://www.google.com" rel="noopener">Sortie rapide ↗</a>
+        </div>
+        <p class="text-center text-on-night-soft text-[12.5px] mt-[30px] font-mono tracking-[0.08em]">PROJET ÉTUDIANT — 16 JOURS D'ACTIVISME CONTRE LES VIOLENCES BASÉES SUR LE GENRE · 25 NOV. → 10 DÉC. 2026</p>
+      </div>
+    </footer>
+  </body>
 </html>
